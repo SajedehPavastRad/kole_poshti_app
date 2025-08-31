@@ -5,12 +5,10 @@ import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
 import android.widget.TextView;
+
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.fragment.app.Fragment;
-import java.text.SimpleDateFormat;
-import java.util.Date;
-import java.util.Locale;
 
 public class HomeFragment extends Fragment {
 
@@ -27,11 +25,13 @@ public class HomeFragment extends Fragment {
         // متن خوش آمدگویی
         tvWelcome.setText("سلام سارا!\nامروز چه کاری میخوای انجام بدی؟ :)");
 
-        // تاریخ امروز
-        String currentDate = new SimpleDateFormat("EEEE, dd MMMM yyyy", new Locale("fa"))
-                .format(new Date());
-        tvDate.setText(currentDate);
+        // تاریخ ثابت
+        tvDate.setText(getJalaliDateWithWeekDay());
 
         return view;
+    }
+
+    private String getJalaliDateWithWeekDay() {
+        return "یکشنبه، ۹ شهریور ۱۴۰۴";
     }
 }
