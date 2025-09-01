@@ -52,7 +52,7 @@
                 android:orientation="vertical"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:background="#FFD6A5"
+                android:background="#e28743"
                 android:padding="16dp"
                 android:layout_marginBottom="16dp"
                 android:elevation="4dp">
@@ -60,7 +60,7 @@
                 <TextView
                     android:text="وسایل سفر"
                     android:textSize="18sp"
-                    android:textStyle="bold"
+                    android:textColor="@color/white"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:gravity="center"/>
@@ -79,7 +79,7 @@
                 android:orientation="vertical"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:background="#abdbe3"
+                android:background="#1e81b0"
                 android:padding="16dp"
                 android:layout_marginBottom="16dp"
                 android:elevation="4dp">
@@ -87,7 +87,7 @@
                 <TextView
                     android:text="خرید"
                     android:textSize="18sp"
-                    android:textStyle="bold"
+                    android:textColor="@color/white"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:gravity="center"/>
@@ -106,7 +106,7 @@
                 android:orientation="vertical"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:background="#FFD6A5"
+                android:background="#e28743"
                 android:padding="16dp"
                 android:layout_marginBottom="16dp"
                 android:elevation="4dp">
@@ -114,7 +114,8 @@
                 <TextView
                     android:text="کارهای شخصی"
                     android:textSize="18sp"
-                    android:textStyle="bold"
+                    android:textColor="@color/white"
+                    android:textAlignment="center"
                     android:gravity="center"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content" />
@@ -133,7 +134,7 @@
                 android:orientation="vertical"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:background="#abdbe3"
+                android:background="#1e81b0"
                 android:padding="16dp"
                 android:layout_marginBottom="16dp"
                 android:elevation="4dp">
@@ -141,7 +142,7 @@
                 <TextView
                     android:text="مدارک"
                     android:textSize="18sp"
-                    android:textStyle="bold"
+                    android:textColor="@color/white"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:gravity="center"/>

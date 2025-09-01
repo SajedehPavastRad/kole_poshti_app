@@ -1,8 +1,7 @@
-<?xml version="1.0" encoding="utf-8"?>
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
-    android:layout_height="match_parent"
-    android:padding="24dp">
+    android:layout_height="wrap_content"
+    android:padding="16dp">
 
     <LinearLayout
         android:orientation="vertical"
@@ -10,39 +9,34 @@
         android:layout_height="wrap_content">
 
         <EditText
-            android:id="@+id/etDestination"
-            android:hint="مقصد سفر"
+            android:id="@+id/etOrigin"
+            android:hint="مبدأ"
             android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginBottom="16dp"/>
+            android:layout_height="wrap_content"/>
+
+        <EditText
+            android:id="@+id/etDestination"
+            android:hint="مقصد"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
 
         <EditText
             android:id="@+id/etStartDate"
             android:hint="تاریخ شروع"
             android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginBottom="16dp"/>
+            android:layout_height="wrap_content"/>
 
         <EditText
             android:id="@+id/etEndDate"
             android:hint="تاریخ پایان"
             android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginBottom="16dp"/>
+            android:layout_height="wrap_content"/>
 
         <EditText
             android:id="@+id/etPeople"
             android:hint="تعداد افراد"
             android:inputType="number"
             android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginBottom="24dp"/>
-
-        <Button
-            android:id="@+id/btnSaveTrip"
-            android:text="ذخیره سفر"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content" />
-
+            android:layout_height="wrap_content"/>
     </LinearLayout>
 </ScrollView>
